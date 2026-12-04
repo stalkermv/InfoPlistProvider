@@ -10,8 +10,8 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/apple/swift-configuration.git", from: "1.2.1"),
-        // Local until PropertyListConfiguration is published; then a URL dependency.
-        .package(path: "../PropertyListConfiguration"),
+        // Follows main while in development; switch to a version once tagged.
+        .package(url: "https://github.com/stalkermv/PropertyListConfiguration.git", branch: "main"),
     ],
     targets: [
         .target(
