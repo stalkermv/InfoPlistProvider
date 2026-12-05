@@ -1,10 +1,3 @@
-//
-//  InfoPlistProvider.swift
-//  InfoPlistProvider
-//
-//  Created by Valeriy Malishevskyi on 03.10.2026.
-//
-
 #if canImport(FoundationEssentials)
 import FoundationEssentials
 #else

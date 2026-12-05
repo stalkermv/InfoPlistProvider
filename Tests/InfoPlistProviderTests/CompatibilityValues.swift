@@ -1,10 +1,3 @@
-//
-//  CompatibilityValues.swift
-//  InfoPlistProviderTests
-//
-//  Created by Valeriy Malishevskyi on 28.11.2026.
-//
-
 import Foundation
 import Testing
 
