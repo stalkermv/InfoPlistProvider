@@ -12,6 +12,8 @@ let package = Package(
         .package(url: "https://github.com/apple/swift-configuration.git", from: "1.2.1"),
         // Follows main while in development; switch to a version once tagged.
         .package(url: "https://github.com/stalkermv/PropertyListConfiguration.git", branch: "main"),
+        // Documentation generation
+        .package(url: "https://github.com/apple/swift-docc-plugin", from: "1.4.0"),
     ],
     targets: [
         .target(
